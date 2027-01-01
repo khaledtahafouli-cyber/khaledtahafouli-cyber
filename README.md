@@ -1,8 +1,6 @@
 # Hi, I'm Khaled Taha Fouly 👋
 
-**High School Student (Minya, Egypt) • Computer Science, Artificial Intelligence & Technical Research**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-beyondresumekhaledportfolio.vercel.app-13294B?style=flat-square)](https://beyondresumekhaledportfolio.vercel.app/)
+**High School Student (Minya, Egypt) • Computer Science, Artificial Intelligence 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-khaledtaha2027-0A66C2?style=flat-square)](https://www.linkedin.com/in/khaledtaha2027)
 [![Email](https://img.shields.io/badge/Email-khaledtahafouli1%40gmail.com-D14836?style=flat-square)](mailto:khaledtahafouli1@gmail.com)
 
